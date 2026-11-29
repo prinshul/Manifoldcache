@@ -20,6 +20,12 @@ python generate_confs_Manifoldcache.py --workdir <checkpoint_dir> --shallow_stri
 
 **Warmup** is the first, noisiest part of sampling, where the network is recomputed at every step and nothing is cached. `--warmup tstar` ends it automatically at T*, the first of the 50 ODE steps where log-SNR(τ) ≥ 0 (τ ≥ ½, signal outweighs noise); without it, warmup is the first `--warmup_frac` of steps (default 0.10). **Cooldown** is the last `--cooldown_frac` of steps (default 0.05), which are also recomputed in full so the final conformer is exact.
 
+## Evaluation
+
+```bash
+python evaluate.py --workdir <save_DIR> --num_workers 8
+```
+
 ## Acknowledgements
 
 Built on the official DiT-MC implementation. If you use this code, please also cite DiT-MC:

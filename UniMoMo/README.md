@@ -20,6 +20,12 @@ python generate_Manifoldcache.py --config configs/test/test_pep.yaml --ckpt chec
 
 **Warmup** is the first, noisiest part of sampling, where the network and its layers are recomputed and not reused. By default (`--warmup tstar`) it ends automatically at T* = max{t : ᾱ_t ≥ ½}, the last step where signal outweighs noise; with `--warmup frac`, warmup is the first `--eps_warmup` / `--warmup_frac` of steps (defaults 0.12 / 0.10). **Cooldown** is the last `--eps_cooldown` / `--cooldown_frac` of steps (defaults 0.08 / 0.05), which are also recomputed in full so the final molecule is exact.
 
+## Evaluation
+
+```bash
+python -m scripts.metrics.peptide --results exports/results.jsonl --num_workers 8
+```
+
 ## Acknowledgements
 
 Built on the official UniMoMo implementation. If you use this code, please also cite UniMoMo:
