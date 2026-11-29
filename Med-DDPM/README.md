@@ -20,6 +20,13 @@ python sample_brats_Manifoldcache.py -w model/model_brats.pt -i dataset/brats202
 
 **Warmup** is the first, noisiest part of sampling, where every block is recomputed and nothing is cached. `--warmup tstar` ends it automatically at T* = max{t : ᾱ_t ≥ ½}, the last step where signal outweighs noise; without it, warmup is the first `--warmup_frac` of steps. **Cooldown** is the last `--cooldown_frac` of steps (default 0), which are also recomputed in full so the final details are exact.
 
+## Evaluation
+ 
+Replace the `real_data_path` with path to brats data and  `generated_path` with path to generated outputs 
+```bash
+python compute_fid.py 
+```
+
 ## Acknowledgements
 
 Built on the official Med-DDPM implementation. If you use this code, please also cite Med-DDPM:
