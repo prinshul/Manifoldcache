@@ -83,12 +83,13 @@ For flow-matching models that integrate from noise (t = 0) to data (t = 1), the 
 If you find this work useful in your research, please cite our paper:
 
 ```bibtex
-@article{pandey2026manifoldcache,
-  title={{ManifoldCache}: Training-Free Diffusion Acceleration via Constraint Manifold Caching},
-  author={Pandey, Prashant and Chowdary, Devineni Sri Venkatraya and Lall, Brejesh},
-  journal={arXiv preprint arXiv:2610.04510},
-  year={2026},
-  url={https://arxiv.org/abs/2610.04510}
+@inproceedings{
+pandey2026manifoldcache,
+title={ManifoldCache: Training-Free Diffusion Acceleration via Constraint Manifold Caching},
+author={Prashant Pandey and Devineni Sri Venkatraya Chowdary and Brejesh Lall},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=IfSl3ULbla}
 }
 ```
 
